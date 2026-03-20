@@ -12,7 +12,7 @@ module Enumerable
   # collect, map
   #
   def collect
-    ret = []
+    ret = [] #: Array[untyped]
     self.each {|item|
       ret << yield( item )
     }
